@@ -79,3 +79,7 @@ python make_fig_extraction.py ../results/exp10-sd/output  # extraction curves an
 python make_fig_pilot.py ../results/exp10-sd/output       # Stable Diffusion step pilot
 python make_fig3.py && python make_fig4.py                # cosine between updates, same and different tasks
 ```
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE).
