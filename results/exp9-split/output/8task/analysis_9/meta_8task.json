@@ -1,0 +1,52 @@
+{
+ "part": "8task",
+ "lambdas": [
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.8,
+  1.0
+ ],
+ "split_seed": 0,
+ "n_test": {
+  "sun397": 19850,
+  "cars": 8041,
+  "resisc45": 6300,
+  "eurosat": 2700,
+  "svhn": 26032,
+  "gtsrb": 12630,
+  "mnist": 10000,
+  "dtd": 1880
+ },
+ "diag": {
+  "8tasks|S+_1e-4": {
+   "factor_rel_err": 0.08018033211173418,
+   "energy_beyond_r": 0.004292491499665817
+  },
+  "8tasks|S+_1e-3": {
+   "factor_rel_err": 0.018605305940785362,
+   "energy_beyond_r": 0.0002944570054518229
+  },
+  "8tasks|F_1e-4": {
+   "factor_rel_err": 1.7805491052021322e-16,
+   "energy_beyond_r": 1.5774266774724736e-30
+  },
+  "8tasks|F_1e-3": {
+   "factor_rel_err": 1.8091341198958214e-16,
+   "energy_beyond_r": 1.606437469586055e-30
+  },
+  "8tasks|I+_1e-4": {
+   "factor_rel_err": 0.9319932564030133,
+   "energy_beyond_r": 0.43575384097207986
+  },
+  "8tasks|I+_1e-3": {
+   "factor_rel_err": 0.934108351531281,
+   "energy_beyond_r": 0.5534047687505682
+  }
+ }
+}

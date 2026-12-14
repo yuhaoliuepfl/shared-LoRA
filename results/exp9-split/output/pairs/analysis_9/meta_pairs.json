@@ -1,0 +1,120 @@
+{
+ "part": "pairs",
+ "lambdas": [
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.8,
+  1.0
+ ],
+ "split_seed": 0,
+ "n_test": {
+  "resisc45": 6300,
+  "eurosat": 2700,
+  "svhn": 26032,
+  "mnist": 10000
+ },
+ "diag": {
+  "svhn+mnist|S+_1e-4": {
+   "factor_rel_err": 0.041066992187500755,
+   "energy_beyond_r": 0.000534638358754194
+  },
+  "svhn+mnist|S+_1e-3": {
+   "factor_rel_err": 0.012927414838854975,
+   "energy_beyond_r": 0.00012320644953340375
+  },
+  "svhn+mnist|F_1e-4": {
+   "factor_rel_err": 1.1831679886707902e-16,
+   "energy_beyond_r": 1.309454679895958e-30
+  },
+  "svhn+mnist|F_1e-3": {
+   "factor_rel_err": 1.2082755814699813e-16,
+   "energy_beyond_r": 1.4734344191054205e-30
+  },
+  "svhn+mnist|I+_1e-4": {
+   "factor_rel_err": 0.7007140429837783,
+   "energy_beyond_r": 0.05299934683925261
+  },
+  "svhn+mnist|I+_1e-3": {
+   "factor_rel_err": 0.7020287780954351,
+   "energy_beyond_r": 0.12647638486643306
+  },
+  "eurosat+resisc45|S+_1e-4": {
+   "factor_rel_err": 0.04068740132970743,
+   "energy_beyond_r": 0.0008411919246946757
+  },
+  "eurosat+resisc45|S+_1e-3": {
+   "factor_rel_err": 0.012264676212532482,
+   "energy_beyond_r": 0.00012683755384038616
+  },
+  "eurosat+resisc45|F_1e-4": {
+   "factor_rel_err": 1.2065855785730933e-16,
+   "energy_beyond_r": 1.4773844220183711e-30
+  },
+  "eurosat+resisc45|F_1e-3": {
+   "factor_rel_err": 1.2082047635547908e-16,
+   "energy_beyond_r": 1.5053021635456355e-30
+  },
+  "eurosat+resisc45|I+_1e-4": {
+   "factor_rel_err": 0.6999991424696533,
+   "energy_beyond_r": 0.10020024966094683
+  },
+  "eurosat+resisc45|I+_1e-3": {
+   "factor_rel_err": 0.7025166307736176,
+   "energy_beyond_r": 0.17862209209643742
+  },
+  "svhn+eurosat|S+_1e-4": {
+   "factor_rel_err": 0.05004347554659532,
+   "energy_beyond_r": 0.0007538997194136599
+  },
+  "svhn+eurosat|S+_1e-3": {
+   "factor_rel_err": 0.014708221670246916,
+   "energy_beyond_r": 0.00013939959439566706
+  },
+  "svhn+eurosat|F_1e-4": {
+   "factor_rel_err": 1.2101078722818052e-16,
+   "energy_beyond_r": 1.3594303865741805e-30
+  },
+  "svhn+eurosat|F_1e-3": {
+   "factor_rel_err": 1.2243139166679207e-16,
+   "energy_beyond_r": 1.5223889626761948e-30
+  },
+  "svhn+eurosat|I+_1e-4": {
+   "factor_rel_err": 0.6997104863259221,
+   "energy_beyond_r": 0.06058676155340819
+  },
+  "svhn+eurosat|I+_1e-3": {
+   "factor_rel_err": 0.7049381427756894,
+   "energy_beyond_r": 0.13504382469101292
+  },
+  "mnist+resisc45|S+_1e-4": {
+   "factor_rel_err": 0.04880852755162023,
+   "energy_beyond_r": 0.0009525326505056479
+  },
+  "mnist+resisc45|S+_1e-3": {
+   "factor_rel_err": 0.013273108402504638,
+   "energy_beyond_r": 0.00013091848475886225
+  },
+  "mnist+resisc45|F_1e-4": {
+   "factor_rel_err": 1.2004694550241812e-16,
+   "energy_beyond_r": 1.522352566502749e-30
+  },
+  "mnist+resisc45|F_1e-3": {
+   "factor_rel_err": 1.2126249627891012e-16,
+   "energy_beyond_r": 1.5469617834278672e-30
+  },
+  "mnist+resisc45|I+_1e-4": {
+   "factor_rel_err": 0.701589680970424,
+   "energy_beyond_r": 0.09786809485692333
+  },
+  "mnist+resisc45|I+_1e-3": {
+   "factor_rel_err": 0.7056756622307824,
+   "energy_beyond_r": 0.17074301534767722
+  }
+ }
+}

@@ -1,0 +1,9 @@
+torch
+torchvision
+transformers
+peft
+datasets
+diffusers
+numpy
+matplotlib
+pillow
